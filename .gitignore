@@ -1,0 +1,40 @@
+# Excluir directorios de compilación de Gradle
+.gradle/
+build/
+
+# Archivos generados por el IDE IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Archivos de compilación de Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+
+# Archivos de log
+*.log
+logs/
+
+# Archivos temporales del sistema operativo
+.DS_Store # macOS
+Thumbs.db # Windows
+.vscode/ # Configuración de Visual Studio Code, si se usa
+# .project # Eclipse
+# .classpath # Eclipse
+# .settings/ # Eclipse
+
+# Archivos de reporte de Karate
+karate-reports/
+
+# Archivos de la Papelera de Reciclaje de Windows
+$RECYCLE.BIN/
+
+# Archivos de configuración local (variables de entorno, etc.) que no deben ir al repo
+# local.properties
+# .env

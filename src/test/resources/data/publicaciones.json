@@ -1,0 +1,5 @@
+[
+  { "titulo": "Mi Primera Publicación JSON", "contenido": "Contenido de la primera publicación.", "idUsuario": 101 },
+  { "titulo": "Segunda Publicación de Prueba", "contenido": "Este es el contenido del segundo post.", "idUsuario": 102 },
+  { "titulo": "Tercera Publicación con Datos", "contenido": "Contenido del post 3 desde JSON.", "idUsuario": 103 }
+]
